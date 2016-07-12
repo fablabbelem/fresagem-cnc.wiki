@@ -1,0 +1,20 @@
+#Teste feito escrevendo a palavra "ABERTO" com área de trabalho de 10x20cm
+
+
+- Pré defina o tamanho da "folha" para o tamanho do material que você tem;
+- Faça o texto que quer gerar o gcode;
+- Vá em (EXTENSIONS>GCODETOOLS>ORIENTATIONS POINTS);
+- Adicione o ponto de orientação para o desenho - Deixando nas configurações padrões ele marcará o (0,0) na origem da folha no canto inferior esquerdo;
+- Defina a espessura na coordenada mais a direita ***no caso do teste desse script onde aparece (100.0; 0.0;-3.0) o -3.0 é o eixo z , espessura do material;***
+- Selecione os desenhos e converta em caminhos com o atalho CTRL-SHIFT-C;
+- Em seguida pressione CTRL-J;
+
+- Vá em (EXTENSIONS>GCODETOOLS>TOOLS LIBRARY);
+- Defina o tipo de ferramenta ou broca e irá utilizar (No caso desse script usaremos uma broca cilindrica)  ;
+
+**Aparecerá uma caixa verde no espaço de trabalho**
+- Em diameter defina o diâmetro da broca;
+- Defina o feed, q é a velocidade de avanço em mm/s;
+- Defina o angulo de penetração;
+
+- Vá em (EXTENSIONS>GCODETOOLS>PATH TO GCODE ## ou caminho para gcode ##);
