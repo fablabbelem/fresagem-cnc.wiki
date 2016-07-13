@@ -7,9 +7,9 @@
 ##[Estojo 1](https://github.com/fablabbelem/fresagem-cnc/blob/master/Imagens/P_20160707_171839.jpg)
 * 2.55mm - Pinça de 3mm - Tam. Total 38mm - Tam. Utilizavel 13mm
 * 2.40mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 10mm
-* 2mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 9mm
+* 2.00mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 9mm
 * 1.60mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 9mm
-* 1mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 9mm
+* 1.00mm - Pinça de 3mm - Tam. Total 37mm - Tam. Utilizavel 9mm
 
 # Fresas e Brocas para Confecção de PCB
 
